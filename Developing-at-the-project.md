@@ -9,6 +9,10 @@ Running the application
 
     go run src/dns.go
 
+Running unit tests
+
+    $ go test -cover=false ./src/github.com/mageddo/dns-proxy-server/.../
+
 # Developing at Intellij 
 * [Install Golang plugin](https://github.com/go-lang-plugin-org)
 * Import the project at `File -> New -> Project from existing sources`
