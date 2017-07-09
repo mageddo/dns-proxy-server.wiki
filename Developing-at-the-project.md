@@ -16,3 +16,4 @@ Running the application
     * `File -> Settings -> Languages & Frameworks -> Go -> Go Libraries`
     * At Project Libraries section add the project folder
 ![](http://pix.toile-libre.org/upload/original/1499630100.png)
+
