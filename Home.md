@@ -1,1 +1,1 @@
-Welcome to the dns-proxy-server wiki!
+Take a look at right panel for Wiki pages
